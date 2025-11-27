@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Imports the font for the logo */
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
